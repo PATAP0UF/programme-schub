@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Téléchargement du programme</title>
+</head>
+<body>
+  <p>Téléchargement en cours... <a id="dl" href="programme.pdf" download="programme-concert.pdf">Cliquez ici si rien ne se passe</a>.</p>
+  <script>
+    window.addEventListener("load", () => {
+      const a = document.getElementById("dl");
+      a.click();
+    });
+  </script>
+</body>
+</html>
